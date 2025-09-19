@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Yovanny Castro">
+    <title>CAFETERIA BOGOTA</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #6b4226;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #a56f47;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        main {
+            padding: 20px;
+        }
+        .mensaje {
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+        }
+        .producto {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+        .producto img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+        }
+        footer {
+            margin-top: 30px;
+            background-color: #6b4226;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CAFETERIA BOGOTA</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#contacto">Contáctenos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="INICIO" class="mensaje">
+            <p>
+                La cafeteria Bogotá se enorgullece en brindar su mejor servicio con calidad humana y 
+                ricos pasteles como bebidas para cualquier ocasión.
+            </p>
+        </section>
+
+        <section id="productos">
+            <h2>PRODUCTOS</h2>
+            <div class="productos">
+                <div class="producto">
+                    <img src="https://cafemalist.com/wp-content/uploads/2020/07/Historia-del-cafe-en-Colombia-cafemalist.jpg" alt="Producto 1">
+                    <p>Café Tradicional</p>
+                </div>
+                <div class="producto">
+                    <img src="https://dulzurasymas2025.wuaze.com/wp-content/uploads/2025/07/cae-especial-1.jpg" alt="Producto 2">
+                    <p>Capuchino Especial</p>
+                </div>
+                <div class="producto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaRoWiuqKT7YOH9fHM68tqG2ZawVsFhO_MGwRFw2_RX6SUpHx03j0IfA7rEjIf-JCTIp8&usqp=CAU" alt="Producto 3">
+                    <p>Pastel de Chocolate</p>
+                </div>
+                <div class="producto">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3ZFVOJZZ1OAbL90JBTh3DC2a_xIVe9Fcgs-_8rAIG39uh5PPD-AhDwknyLJ9S7KjVWps&usqp=CAU" alt="Producto 4">
+                    <p>Tarta de Fresas</p>
+                </div>
+                <div class="producto">
+                    <img src="https://www.shutterstock.com/image-photo/disposable-plastic-glass-cold-orange-260nw-2479326981.jpg" alt="Producto 5">
+                    <p>Jugo Natural</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>CONTACTENOS</h2>
+            <p>Teléfono: +57 314 875 3836</p>
+            <p>Email: contacto@cafeteriabogota.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CAFETERIA BOGOTA - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
